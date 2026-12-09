@@ -6,7 +6,7 @@ post after its "small refactor" quietly touched 214 files.
 """
 import os
 
-LINE = "refactor: it was supposed to be one line, but 214 files disagreed"
+LINE = "refactor: renamed one variable; 214 files heard about it"
 
 
 def main() -> None:
